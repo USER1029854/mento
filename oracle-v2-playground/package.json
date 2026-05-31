@@ -1,0 +1,25 @@
+{
+  "name": "oraclesv2",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "format": "prettier --write \"**/*.{js,mjs,json,md,sol,yml}\" --list-different",
+    "format:check": "prettier --check \"**/*.{js,mjs,json,md,sol,yml}\"",
+    "lint": "solhint \"{src,script}/**/*.sol\" -w 0 && solhint \"test/**/*.sol\" -c .solhint.test.json -w 0",
+    "build": "forge build",
+    "test": "forge test",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": "Philip Paetz <philip.paetz@me.com>",
+  "license": "ISC",
+  "devDependencies": {
+    "husky": "^9.0.11",
+    "lint-staged": "^15.2.2",
+    "prettier": "^3.2.5",
+    "prettier-plugin-solidity": "^1.3.1",
+    "solhint": "^4.5.4",
+    "solhint-community": "^4.0.0"
+  }
+}
